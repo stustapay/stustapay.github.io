@@ -3159,7 +3159,7 @@ paths:
           content:
             application/json:
               schema:
-                $ref: '#/components/schemas/NormalizedList_UserTagDetail__int_'
+                $ref: '#/components/schemas/NormalizedList_UserTagDetail_int_'
         '404':
           description: Not found
         '422':
@@ -7684,7 +7684,7 @@ components:
         - event_privileges_at_node
         - node_privileges_at_node
       title: NodeSeenByUser
-    NormalizedList_UserTagDetail__int_:
+    NormalizedList_UserTagDetail_int_:
       properties:
         ids:
           items:
@@ -10547,6 +10547,11 @@ components:
         type:
           type: string
           title: Error Type
+        input:
+          title: Input
+        ctx:
+          type: object
+          title: Context
       type: object
       required:
         - loc
